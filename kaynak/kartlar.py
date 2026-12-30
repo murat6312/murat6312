@@ -9,7 +9,7 @@ EN, BOY, TEL, UST = 520, 760, 300, 170          # kart eni, boyu, telefon ekran�
 X, C = (EN - TEL) // 2, 9                       # ekranın solu, çerçeve kalınlığı
 
 KARTLAR = {  # ad, açıklama, zemin, yazı, görüntü (projeler klasörüne göre), videonun üstünden kırpılan, videonun süresi
-    'wakecoach': ('WakeCoach', 'Alarm with wake-up missions', '#2e1f5e', '#ffffff', 'WakeCoach/docs/screenshots/ring-math.png', 0, 0),
+    'support-agent': ('AI Support Agent', 'Card terminal help for shops', '#10233b', '#ffffff', 'github-profil/kaynak/pos-ekrani-en.png', 0, 0),
     'knockwind': ('Knockwind', 'Wind and block puzzle game', '#1a6fb0', '#ffffff', 'vitrin/medya/knockwind.mp4', 0, 7),
     'legendfolio': ('Legendfolio', 'Famous investors’ stock picks', '#7a5c16', '#ffffff', 'vitrin/medya/legendfolio-2.webp', 0, 0),
     'elastic-connect': ('Elastic Connect', 'Rubber band puzzle game', '#0e4f5c', '#ffffff', 'vitrin/medya/elastic-connect.mp4', 46, 6.8),
